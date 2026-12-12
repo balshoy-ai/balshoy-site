@@ -1,0 +1,9 @@
+# Balshoy AI
+
+> Balshoy AI replaces monolithic Mixture-of-Experts models with an Event-Driven Multi-Agent Mesh orchestrating independent AI microservices across heterogeneous hardware like a symphony orchestra.
+
+Instead of routing tokens inside a single network, an LLM-Planner decomposes complex intent into a typed Directed Acyclic Graph (DAG) of subtasks and dispatches them via a Capability Registry over an asynchronous message broker. Governed by a resilient State Machine orchestrator with Dead Letter Queues, Vector Memory, and standardized event streams, Balshoy AI transforms isolated models into a modular, fault-tolerant agentic system.
+
+## Links
+
+- [GitHub](https://github.com/balshoy-ai)
