@@ -1,40 +1,60 @@
 body {
-
-  background-color: #BA1D2C;
+  background-color: #f8fafc;
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 100%;
 }
 
 .container {
-  margin: 10vw
+  margin: 10vw;
+  max-width: 50rem;
 }
 
 .logo {
   width: 100%;
-  max-width: 470px;
+  max-width: 25rem;
   height: auto;
 }
 
+p {
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
 nav {
-  margin-top: 50px;
-  color: white;
-  font-family: sans-serif;
-  font-weight: 500;
-  font-size: 1.18rem;
+  margin-top: clamp(1.25rem, 3vw, 1.875rem);
+  color: #0f172a;
+  font-size: clamp(1rem, 0.95rem + 0.4vw, 1.125rem);
   text-transform: uppercase;
 }
 
-a {
-  color: white;
+.btn {
+  display: inline-block;
+  padding: 0.75em 1.5em;
+  background-color: #c4c6c7;
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
   text-decoration: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
 }
 
-a:hover {
-  padding-bottom: 3px;
-  box-shadow: 0 3px 0 0 white;
-  background-color: transparent;
-  transition: box-shadow 0.3s ease;
-  box-shadow: 0 3px 0 0 rgba(255, 255, 255, 0.6);
+.btn:hover {
+  background-color: #acadae;
 }
 
-nav a:nth-child(n+2) {
-  margin-left: 30px;
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
 }
